@@ -1,0 +1,7 @@
+defaults:
+  - metaworld
+  - _self_
+num_train_frames: ${num_train_frames}
+stddev_schedule: 'linear(1.0,0.1,500000)'
+
+# 之前的任务，貌似一直包含以下参数

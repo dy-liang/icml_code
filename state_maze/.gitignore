@@ -1,0 +1,17 @@
+log/
+**/log/
+
+exp_local/
+**/exp_local/
+
+pretrained_models/
+**/pretrained_models/
+
+MAZE_state/log/
+MAZE_state/exp_local/
+MAZE_state/pretrained_models/
+DMC_state/log/
+DMC_state/exp_local/
+DMC_state/pretrained_models/
+
+__pycache__/

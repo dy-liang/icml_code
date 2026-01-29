@@ -1,0 +1,16 @@
+exp_local/
+log/
+nohup.out
+run.sh
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+eggs/
+.eggs/
+*.egg-info/
+*.egg
+exp_local/
+.cache
+
